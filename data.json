@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "title": "دليل تعلم البرمجة",
+    "category": "تعليم",
+    "icon": "fa-solid fa-code",
+    "link": "https://example.com/files/programming-guide.pdf"
+  },
+  {
+    "id": 2,
+    "title": "تقرير الشركة السنوي 2024",
+    "category": "أعمال",
+    "icon": "fa-solid fa-chart-line",
+    "link": "https://example.com/files/annual-report.pdf"
+  },
+  {
+    "id": 3,
+    "title": "أساسيات التصميم الجرافيكي",
+    "category": "تصميم",
+    "icon": "fa-solid fa-pen-nib",
+    "link": "https://example.com/files/design-basics.pdf"
+  },
+  {
+    "id": 4,
+    "title": "قوانين العمل الجديدة",
+    "category": "قانون",
+    "icon": "fa-solid fa-scale-balanced",
+    "link": "https://example.com/files/laws.pdf"
+  },
+  {
+    "id": 5,
+    "title": "دورة التسويق الرقمي",
+    "category": "تسويق",
+    "icon": "fa-solid fa-bullhorn",
+    "link": "https://example.com/files/marketing.pdf"
+  },
+  {
+    "id": 6,
+    "title": "مقدمة في الذكاء الاصطناعي",
+    "category": "تكنولوجيا",
+    "icon": "fa-solid fa-robot",
+    "link": "https://example.com/files/ai-intro.pdf"
+  }
+]
